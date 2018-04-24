@@ -16,7 +16,7 @@
 	}`
 ## 二、开发
 1. 实例化UploadUtils ` UploadUtils uploadUtils = new UploadUtils(this);`
-2. 传入文件信息和文件服务器地址开始上传
+2. 传入文件信息和文件服务器地址开始异步上传
       单文件 `new UploadFileInfo(String path)`path即本地路径
       多文件 `List<UploadFileInfo>`用集合封装UploadFileInfo  传入即可
     调用`uploadUtils.uploadFilesByOkHttp()`传入参数开始上传
